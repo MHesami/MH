@@ -1,0 +1,11 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Library data directory
+personal_library/library/
+
+# Test files
+*.docx
+*.pdf
